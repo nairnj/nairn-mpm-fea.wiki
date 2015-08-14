@@ -1,4 +1,4 @@
-## MacOS X Complete Package - **NairnFEAMPM** ##
+## **NairnFEAMPM** - A Complete MacOS Package ##
 
 If you are working on a Mac computer, you can download the <a href='http://osupdocs.forestry.oregonstate.edu/index.php/NairnFEAMPM'><b>NairnFEAMPM</b></a>.application. This application lets you edit command files for input to code engines, run calculations, and visualize the results. It also contains precompiled binaries allowing you to run calculations without downloading and compiling this project. But you can also download the latest version of the source code compile (and change if you want) and tell **NairnFEAMPM** to run those binaries instead of the precompiled binaries. To use this method with **NairnFEAMPM**, see its help information on "Code Engine Development."
 

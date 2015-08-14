@@ -1,8 +1,8 @@
-# Introduction #
+## Introduction #
 
 This page gives brief history of the main changes in various version of the `NairnMPM` code engine.
 
-# Version in the Code #
+## Version in the Code #
 
 The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
@@ -12,7 +12,7 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 	buildnumber=0;					// build number
 ```
 
-# Version History #
+## Version History #
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 

@@ -2,6 +2,8 @@
 
 When the current code seems to be broken, it might be necessary to check out previous revisions to see what changed to cause the problem. This partial list has notes on certain key features put into various versions and on when source code was actually changed. Non-unique versions mean only comments or documentation was changed, but no source code was changed (or a change appear in several commits).
 
+This version apply to version number in the SVN repository for [this project on Google code](https://code.google.com/p/nairn-mpm-fea/). This project converted to GitHub on August 14, 2015 because Google Code terminated a development option on August 25, 2015. The version below, however, should still be accessible as read-only, if needed, for a long time.
+
 
 ## Known Unique Revisions #
 

@@ -43,18 +43,19 @@ Revisions before the start of the table or after the end of table have not been 
 | <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=259'>r259</a> | 14 Oct 2010 | Improved traction laws to work with interacting cracks |
 | <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=264'>r264</a> | 3 Nov 2010 | Traction loads better balanced<br>Improved surface mass calculation when updating crack surfaces and plane by <code>avg</code><br>Wide-open cracks with no tractions are collapsed<br>Added <code>VKArchive</code> option for total strain |
 | <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=274'>r274</a> | 1 DEC 2010 | Converted to Xerces 3.1.1 (now required to compile and run)<br>Fixed bug in contact detection on some machines (depending on uninitialized doubles)<br>Converted <code>longs</code> to <code>ints</code> to avoid machine-dependent 64 bit results (NairnMPM can compile either) |
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=289'>r289</a> </td><td> 13 JAN 2011 </td><td> Added Polyhedron option for 3D simulations </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=312'>r312</a> </td><td> 18 APR 2011 </td><td> Langrange 2D element added. It is used in FEA. I does not seem to work well in MPM (and therefore disabled). It might work if a GIMP option is added. </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=322'>r322</a> </td><td> 7 JUN 2011 </td><td> Enhanced Polyhedron option for 3D simulations and enhanced BMP command for new options </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=324'>r324</a> </td><td> 6 JUL 2011 </td><td> Converted Mooney material into full 2D and 3D, isotropic, hyperelastic material </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=374'>r374</a> </td><td> 26 JAN 2012 </td><td> Release 3.0 tagged. See wiki on NairnMPM versions </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=410'>r410</a> </td><td> 1 JUN 2012 </td><td> Added ideal gas material </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=430'>r430</a> </td><td> 29 AUG 2012 </td><td> Added binary tree crack method </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=468'>r468</a> </td><td> 28 SEP 2012 </td><td> Added CPDI, traction BCs, started HEDevelopment branch </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=504'>r504</a> </td><td> 29 OCT 2012 </td><td> Revised Mooney material for incremental deformation gradient </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=532'>r532</a> </td><td> 7 DEC 2012 </td><td> GIMP with other numbers or particles per element </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=536'>r536</a> </td><td> 7 DEC 2012 </td><td> Axisymmetric branch brought into main trunk </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=560'>r560</a> </td><td> 19 DEC 2012 </td><td> Added energy dissipation calculation to viscoelastic materials </td></tr>
-<tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=579'>r579</a> </td><td> 6 JAN 2013 </td><td> Added working directory option </td></tr></tbody></table>
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=289'>r289</a> | 13 JAN 2011 | Added Polyhedron option for 3D simulations |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=312'>r312</a> | 18 APR 2011 | Langrange 2D element added. It is used in FEA. I does not seem to work well in MPM (and therefore disabled). It might work if a GIMP option is added. |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=322'>r322</a> | 7 JUN 2011 | Enhanced Polyhedron option for 3D simulations and enhanced BMP command for new options |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=324'>r324</a> | 6 JUL 2011 | Converted Mooney material into full 2D and 3D, isotropic, hyperelastic material |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=374'>r374</a> | 26 JAN 2012 | Release 3.0 tagged. See wiki on NairnMPM versions |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=410'>r410</a> | 1 JUN 2012 | Added ideal gas material |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=430'>r430</a> | 29 AUG 2012 | Added binary tree crack method |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=468'>r468</a> | 28 SEP 2012 | Added CPDI, traction BCs, started HEDevelopment branch |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=504'>r504</a> | 29 OCT 2012 | Revised Mooney material for incremental deformation gradient |
+ <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=532'>r532</a> | 7 DEC 2012 | GIMP with other numbers or particles per element |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=536'>r536</a> | 7 DEC 2012 | Axisymmetric branch brought into main trunk |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=560'>r560</a> | 19 DEC 2012 | Added energy dissipation calculation to viscoelastic materials |
+| <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=579'>r579</a> | 6 JAN 2013 | Added working directory option |
+|:---------|:-----|:------------------|
 
 This list is no longer being maintained, but you can browse through versions in the <a href='http://code.google.com/p/nairn-mpm-fea/source/list'>source list page</a> to get an idea if which revisions had real changes a which had only cosmetic or documentation changes.

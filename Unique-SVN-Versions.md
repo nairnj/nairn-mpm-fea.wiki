@@ -7,8 +7,8 @@ When the current code seems to be broken, it might be necessary to check out pre
 
 Revisions before the start of the table or after the end of table have not been checked. Revisions between any two numbers should be avoided when comparing to older code. Those revisions are either identical or might have a partial commit and should not be used.
 
-| Revision | Date | Change highlights |
-|:---------|:-----|:------------------|
+| Revision | Date      | Change highlights      |
+|:---------|:----------|:-----------------------|
 | [r45](https://code.google.com/p/nairn-mpm-fea/source/detail?r=45) | 29 Dec 2009 | Official 1.0 now on Google Code |
 | [r79](https://code.google.com/p/nairn-mpm-fea/source/detail?r=79) | 30 Dec 2009 | Changed to 7.2.1  |
 | [r104](https://code.google.com/p/nairn-mpm-fea/source/detail?r=104) | 14 Jan 2010 | Changed to 7.2.1, Anisotropic 3D, but<br>broke. Fixed in <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=120'>r120</a> |
@@ -56,6 +56,5 @@ Revisions before the start of the table or after the end of table have not been 
 | <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=536'>r536</a> | 7 DEC 2012 | Axisymmetric branch brought into main trunk |
 | <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=560'>r560</a> | 19 DEC 2012 | Added energy dissipation calculation to viscoelastic materials |
 | <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=579'>r579</a> | 6 JAN 2013 | Added working directory option |
-|:---------|:-----|:------------------|
 
 This list is no longer being maintained, but you can browse through versions in the <a href='http://code.google.com/p/nairn-mpm-fea/source/list'>source list page</a> to get an idea if which revisions had real changes a which had only cosmetic or documentation changes.

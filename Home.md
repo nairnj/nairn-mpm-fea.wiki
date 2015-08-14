@@ -1,9 +1,8 @@
-## John A. Nairn Research Software ##
-This project contains source code for the computation mechanics software originating from <a href='http://www.cof.orst.edu/cof/wse/faculty/Nairn'>John A. Nairn's research group</a> at <a href='http://oregonstate.edu/'>Oregon State University</a>.
+## John A. Nairn Computational Mechanics Research Software ##
 
-## Computational Mechanics Code Engines ##
+This project contains source code for the computational mechanics software originating from <a href='http://www.cof.orst.edu/cof/wse/faculty/Nairn'>John A. Nairn's research group</a> at <a href='http://oregonstate.edu/'>Oregon State University</a>.
 
-The code engines `NairnFEA` and `NairnMPM` do finite element analysis (FEA) and material point method (MPM) calculations. They are platform-independent `C++` code projects. The FEA engine is static, linear elastic, and 2D. The MPM engine is 2D or 3D, is dynamic, and can handle any defined material types.
+The computational mechanics code engines included in the projected called `NairnFEA` and `NairnMPM` do finite element analysis (FEA) and material point method (MPM) calculations. They are platform-independent `C++` code projects. The FEA engine is static, linear elastic, and 2D. The MPM engine is 2D or 3D, is dynamic, and can handle any defined material types.
 
 ## MacOS X Complete Package - **NairnFEAMPM** ##
 
@@ -17,7 +16,7 @@ Documentation for downloading, installing, and using this software is provided  
 
 ## Getting Started ##
 
-The steps for getting starter are
+The steps for getting started are
 
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Download_Source_Code'>Download the Project</a>
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Compile_the_Code_Engines'>Compile the Code Engines</a>

@@ -16,6 +16,7 @@ The steps for getting started are
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Compile_the_Code_Engines'>Compile the Code Engines</a>
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Options_for_Running_Calculations'>Run Calculations</a>
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Main_Page#Visualization'>Visualizing Results</a>
+  1. [[Mac Quick Start]] - Mac users can try out a complete package with everything precompiled and ready to run and visualize.
 
 ## Version History ##
 

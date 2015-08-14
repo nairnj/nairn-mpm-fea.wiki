@@ -1,8 +1,8 @@
-# Introduction #
+## Introduction #
 
 This page explains how to create a new types of elements for NairnFEA and NairnMPM.
 
-# Add an Element for NairnFEA and/or NairnMPM #
+## Add an Element for NairnFEA and/or NairnMPM #
 
 The following sections described the various tasks needed to support a new element type in NairnFEA and NairnMPM. Since NairnMPM is typcially based only on 4-node 2D and 8-node 3D elements, these tasks are mostly about adding them for NairnFEA, but a research task on new MPM elements could be a potential reason to add MPM elements.
 
@@ -52,7 +52,7 @@ During initialization of a calculation, the mesh is created and divided into ele
 ```
 <elem type='2' matl='1' angle='0' thick='10'>1,5,69,68</elem>
 ```
-> > where type is element code (numeric ID defined above), `matl` is numerical material ID, `angle` is material angle for anisotropic materials, and `thick` is thickness in mm. The data is list of node numbers (delimited by white space, commas, colons, or semicolons). This creating method is only used when explicitly generating meshes, which is very uncommon in FEA and not recommended for MPM (because it cannot use GIMP). Support for the new element in this subroutine is therefore optional. To provide support, add a new `case` to the `switch` block to verify the right number of nodes were received and then to create an instance of the new element. If omitted, this uncommon mesh method will not be able to use the new element type.
+where type is element code (numeric ID defined above), `matl` is numerical material ID, `angle` is material angle for anisotropic materials, and `thick` is thickness in mm. The data is list of node numbers (delimited by white space, commas, colons, or semicolons). This creating method is only used when explicitly generating meshes, which is very uncommon in FEA and not recommended for MPM (because it cannot use GIMP). Support for the new element in this subroutine is therefore optional. To provide support, add a new `case` to the `switch` block to verify the right number of nodes were received and then to create an instance of the new element. If omitted, this uncommon mesh method will not be able to use the new element type.
 
 ## Possible Issues ##
 

@@ -4,10 +4,6 @@ This project contains source code for the computational mechanics software origi
 
 The computational mechanics code engines included in the projected called `NairnFEA` and `NairnMPM` do finite element analysis (FEA) and material point method (MPM) calculations. They are platform-independent `C++` code projects. The FEA engine is static, linear elastic, and 2D. The MPM engine is 2D or 3D, is dynamic, and can handle any defined material types.
 
-## Documentation Files ##
-
-Documentation for downloading, installing, and using this software is provided  on the <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Main_Page'>OSUPDocs Wiki</a>. The downloaded project also has brief documentation.
-
 ## Getting Started ##
 
 The steps for getting started are
@@ -18,9 +14,13 @@ The steps for getting started are
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Main_Page#Visualization'>Visualizing Results</a>
   1. [[Mac Quick Start]] - Mac users can try out a complete package with everything precompiled and ready to run and visualize.
 
+## Documentation Files ##
+
+Complete documentation (including the downloading, installing, and using this software steps above) is provided on the <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Main_Page'>OSUPDocs Wiki</a>. The cloned project also has brief documentation.
+
 ## Version History ##
 
-Other wiki pages in this section give brief notes on the version history or the code engines.
+Other wiki pages in this section give brief notes on the version history of the code engines.
 
   * [[NairnMPM Version History]]
   * [[NairnFEA Version History]]

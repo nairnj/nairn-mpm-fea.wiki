@@ -55,7 +55,7 @@ NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions c
     * Convert BMP file and angle file to fill elements in a mesh and remove unused elements and nodes
     * Requence finds connectivity issues and should be on when BMP is used
 
-# Archival Version History #
+## Archival Version History #
 
 Prior to being in `GoogleCode.com`, NairnMPM was in a local repository. That repository is available if needed. The prior versions are:
 
@@ -93,7 +93,7 @@ Prior to being in `GoogleCode.com`, NairnMPM was in a local repository. That rep
     * Has NairnFEA 2.0.0
     * Code reorganized and NairnFEA and NairnMPM combined in single NairnCode
 
-# Additional NairnFEA History #
+## Additional NairnFEA History #
 
 The following versions are from a prior repository and are no longer available:
 

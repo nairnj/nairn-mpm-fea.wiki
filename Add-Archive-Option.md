@@ -1,6 +1,6 @@
 ## Introduction #
 
-NairnMPM has a customizable archive method. This page explains how to add an option to archive a new quantity from the calculation results. This page also explains how to [add a new quantity][Add Archive Option#add-global-archive-quantity] to the global archiving feature.
+NairnMPM has a customizable archive method. This page explains how to add an option to archive a new quantity from the calculation results. This page also explains how to [add a new quantity](Add Archive Option#add-global-archive-quantity) to the global archiving feature.
 
 ## Basic Steps #
 

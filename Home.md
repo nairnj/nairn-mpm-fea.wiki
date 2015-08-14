@@ -22,3 +22,5 @@ The steps for getting started are
 Other wiki pages in this section give brief notes on the version history or the code engines.
 
   * [[NairnMPM Version History]]
+  * [[NairnFEA Version History]]
+  * [[NairnFEAMPMViz Version History]]

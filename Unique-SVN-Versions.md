@@ -11,7 +11,7 @@ Revisions before the start of the table or after the end of table have not been 
 |:---------|:-----|:------------------|
 | [r45](https://code.google.com/p/nairn-mpm-fea/source/detail?r=45) | 29 Dec 2009 | Official 1.0 now on Google Code |
 | [r79](https://code.google.com/p/nairn-mpm-fea/source/detail?r=79) | 30 Dec 2009 | Changed to 7.2.1  |
-| [r104](https://code.google.com/p/nairn-mpm-fea/source/detail?r=104) | 14 Jan 2010 | Changed to 7.2.1, Anisotropic 3D, but<br>broke. Fixed in <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=120'>r120</a> <br>
+| [r104](https://code.google.com/p/nairn-mpm-fea/source/detail?r=104) | 14 Jan 2010 | Changed to 7.2.1, Anisotropic 3D, but<br>broke. Fixed in <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=120'>r120</a> |
 <tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=120'>r120</a> </td><td> 13 Mar 2010 </td><td> Changed to 7.2.3, Fixed broken 2D code </td></tr>
 <tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=151'>r151</a> </td><td> 5 May 2010 </td><td> Added <code>nmix</code> for mixed mode fracture criteria </td></tr>
 <tr><td> <a href='https://code.google.com/p/nairn-mpm-fea/source/detail?r=157'>r157</a> </td><td> 10 May 2010 </td><td> Tried combining rigid particles between crack velocity fields </td></tr>

@@ -1,8 +1,8 @@
-# Introduction #
+## Introduction #
 
 NairnMPM has a customizable archive method. This page explains how to add an option to archive a new quantity from the calculation results. This page also explains how to [add a new quantity](#Add Global Archive Quantity) to the global archiving feature.
 
-# Basic Steps #
+## Basic Steps #
 
   1. Create new constant and add to archive constants in `ArchiveData.hpp`
     * Put particle property before `ARCH_MAXMPMITEMS`
@@ -17,6 +17,6 @@ NairnMPM has a customizable archive method. This page explains how to add an opt
     * Add writing option in `ArchiveData::FillArchive()`
     * Add reversing option in `ArchiveData::FillArchive()`
 
-# Add Global Archive Quantity #
+## Add Global Archive Quantity #
 
 The method to add global quantity for archiving is explained in comments at the start of `GlobalQuantity.cpp`'

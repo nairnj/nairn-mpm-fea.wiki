@@ -16,9 +16,24 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
-  * Current main trunk
-    * Working on NairnMPM 11.0
-    * Major changes to version 10 to allow new `ConsistUnits` mode
+  * Version 11.1 (13 Jan 2016)
+    * Synched many changes and added some features from development OSParticular code
+    * Friction and imperfect interfaces implementation all rewritten use the new "contact laws." Addition of custom contact laws is not difficult.
+    * Static and dynamic coefficient of friction in new CoulombFriction contact law
+    * AdjustTimeStep task looks at particle velocities as well deformation (needed most when modeling liquids)
+    * Crack surface movement changed (based on theory) and looks better
+    * Viscoelastic material added an option to find pressure using Mie-Gruneissen equation of state
+    * Viscoelastic material had a bug for more than one lifetime (bug was fixed)
+    * Improved heat flow calculation, frictional heating, and added archive for global friction work
+    * Plastic energy consistently tracks irreversible entropy for material that dissipate energy. Entropy tracks reversible and irreversible where reversible entropy is isoentropic heating.
+    * Heating due to friction now uses a second order calculation for improved convergence.
+    * Two rigid materials contacting same nonrigid material is handled by using the dominant rigid material.
+    * Boundary condition rigid particles can optionally extrapolate to the grid before setting boundary conditions. This option can help when rigid particle velocities depend on position (such as in shear deformation)
+    * Each material can use custom particle damping or PIC damping.
+    * Grid body force can now be a function of time and position.
+
+  * Version 11.0
+    * Major changes to version 10 to allow new `ConsistendUnits` mode
     * All low strain material were converted to work better for large rotation problems and have two options for rotation calculations (see `largeRotation` material property). The main improvements are better reporting of strains and more accurate treatment of anisotropic materials. Note however, this this feature was not fully working until [revision 1174](https://code.google.com/p/nairn-mpm-fea/source/detail?r=1174).
     * Global archiving of contact force can get force on one material
     * Global and VTK archiving for deformation gradient
@@ -313,4 +328,3 @@ The following versions are from a prior repository and no longer available:
   * NairnMPM2\_0 (22 JAN 2003)
     * This is MPM code with fracture and has the newly revised method for archiving data.
     * As a first use of the new archived methods, the material points can now optionally archive particle strain energy and the separate components of the shear strain (du/dy and dv/dx).
-

@@ -7,9 +7,9 @@ This page gives brief history of the main changes in various version of the `Nai
 The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 ```
-	version=7;					// main version
-	subversion=2;					// subversion (must be < 10)
-	buildnumber=0;					// build number
+	version=7;                          // main version
+	subversion=2;                       // subversion (must be < 10)
+	buildnumber=0;                      // build number
 ```
 
 ## Version History #
@@ -32,7 +32,7 @@ NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions c
     * Each material can use custom particle damping or PIC damping.
     * Grid body force can now be a function of time and position.
 
-  * Version 11.0
+  * Version 11.0 (14 AUG 2015)
     * Major changes to version 10 to allow new `ConsistendUnits` mode
     * All low strain material were converted to work better for large rotation problems and have two options for rotation calculations (see `largeRotation` material property). The main improvements are better reporting of strains and more accurate treatment of anisotropic materials. Note however, this this feature was not fully working until [revision 1174](https://code.google.com/p/nairn-mpm-fea/source/detail?r=1174).
     * Global archiving of contact force can get force on one material

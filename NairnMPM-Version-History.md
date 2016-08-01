@@ -16,6 +16,14 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
+  * Version 11.2 (1 Aug 2016)
+    * Synched many changes and added some features from development OSParticular code (still testing to make sure synched correctly, but all looks fine so far)
+    * Fixed parallel bugs in move cracks (if many cracks) and in reset elements tasks
+    * Added linear and angular momentum to options for global archiving
+    * Add Kmax property to HEMGEOSMaterial and Viscoelastic materials to add stability when compression exceeds fit range of the MGEOS equation of state
+    * TaitLiquid can archive shear rate in a history variable
+    * No have five strain update methods (USF, USL+, USL-, USAVG+, and USAVG-)
+
   * Version 11.1 (13 Jan 2016)
     * Synched many changes and added some features from development OSParticular code
     * Friction and imperfect interfaces implementation all rewritten use the new "contact laws." Addition of custom contact laws is not difficult.

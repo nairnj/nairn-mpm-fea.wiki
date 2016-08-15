@@ -15,9 +15,11 @@ public static final String versionReadable="Version 3.0.0";
 NairnFEAMPMViz was first imported to `GoogleCode.com` as version 3.0.0. The versions currently in this project are as follows:
 
   * Current main trunk
-    * Working on NairnFEAMPMViz 6.1.0
+    * Working on NairnFEAMPMViz 6.4.0
     * Updated to read results run using any `ConsistentUnits` settings
     * Update to plot strains better and can plot elastic and plastic strains for more materials
+    * Changed MPM particle and mesh plots to plot energy density (per unit volume) instead of total energy. Time plots to get energy of all particle still get total energy.
+    * Mass plot option change to density, which changes due to deformation.
 
   * Version\_10 (31 May 2015)
     * Has NairnFEAMPMViz 6.1.0

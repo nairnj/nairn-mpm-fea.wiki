@@ -16,8 +16,13 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
+  * Version 11.4 (23 SEP 2016)
+    * Most materials now include coupling term between elastic dilation and heating (compression heats and tension cools). These allow heating effects whenever in a non-isothermal mode.
+    * Prior thermal ramp commands have been replaced by a thermal ramp custom task.
+    * Revised many memory error handlers. While these almost never happens, it is possible some things that would crash without explanation might now explain the problem.
+
   * Version 11.3 (14 Aug 2016)
-    * Synched many changes and added some features from development OSParticular code (still testing to make sure synched correctly, but all looks fine so far)
+    * Synched many changes and added some features from development OSParticulas code
     * Fixed bug adding crack tractions due to cohesive laws
     * Fixed parallel bugs in move cracks (if many cracks) and in reset elements tasks
     * Added linear and angular momentum to options for global archiving

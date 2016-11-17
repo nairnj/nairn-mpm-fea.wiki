@@ -29,6 +29,7 @@ NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions c
     * Add Kmax property to HEMGEOSMaterial and Viscoelastic materials to add stability when compression exceeds fit range of the Mie-Gruneissen equation of state
     * TaitLiquid can archive shear rate in a history variable
     * No have five strain update methods (USF, USL+, USL-, USAVG+, and USAVG-)
+    * HeatFlux BC's used to ignore the time variable to start the flux; it is now supported
 
   * Version 11.1 (13 Jan 2016)
     * Synched many changes and added some features from development OSParticular code

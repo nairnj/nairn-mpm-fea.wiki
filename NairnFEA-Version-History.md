@@ -19,7 +19,8 @@ NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions c
   * Current main trunk
     * Working on NairnFEA 5.1
     * Add project and change source to allow compiling in Visual Studio on PC
-    * New <MPMArchive> command for XML input files
+    * Arc options for Rect and Oval when using shapes to set up mesh
+    * Cut command to allow nested shapes to add and more elements
 
   * Version 5.0
     * Major changes to version 4 to allow new `ConsistUnits` mode

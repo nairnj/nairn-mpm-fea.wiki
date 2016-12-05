@@ -17,6 +17,7 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
   * Current Trunk (from 5 Dec 2016)
+    * Working on version 11.5
     * Add project and change source to allow compiling in Visual Studio on PC
     * Arc options for Rect and Oval when using shapes to set up mesh
     * Cut command to allow nested shapes to add and remove particles

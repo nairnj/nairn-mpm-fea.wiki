@@ -16,7 +16,12 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
-  * Version 11.4 (23 SEP 2016)
+  * Current Trunk (from 5 Dec 2016)
+    * Arc options for Rect and Oval when using shapes to set up mesh
+    * Cut command to allow nested shapes to add and more elements
+    * New &lt;MPMArchive&gt; command for XML input files
+
+  * Version 11.4 (until 4 Dec 2016)
     * Most materials now include coupling term between elastic dilation and heating (compression heats and tension cools). These allow heating effects whenever in a non-isothermal mode.
     * Prior thermal ramp commands have been replaced by a thermal ramp custom task.
     * Revised many memory error handlers. While these almost never happens, it is possible some things that would crash without explanation might now explain the problem.

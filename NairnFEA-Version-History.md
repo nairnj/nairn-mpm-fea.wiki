@@ -17,10 +17,14 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions currently in this project are as follows:
 
   * Current main trunk
-    * Working on NairnFEA 5.0
+    * Working on NairnFEA 5.1
+    * Add project and change source to allow compiling in Visual Studio on PC
+    * New <MPMArchive> command for XML input files
+
+  * Version 5.0
     * Major changes to version 4 to allow new `ConsistUnits` mode
 
-  * Version\_10 (31 May 2015
+  * Version\_10 (31 May 2015)
     * Has NairnFEA 4.0.0
 
   * Release-5.0 (9 Feb 2014): On Jan 14, 2014, an OpenMP branch replaced the main trunk for this release. That branch was started on April 2, 2013 to make parallel code. The FEA parallelization was done in August.

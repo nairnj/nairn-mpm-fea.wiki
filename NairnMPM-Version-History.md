@@ -16,10 +16,15 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
-  * Current Trunk (from 5 Dec 2016)
-    * Working on version 11.5
-    * Add project and change source to allow compiling in Visual Studio on PC
+  * Version 12.0 (to 9 April 2016)
+    * Grid and Particle boundary conditions are now all done with a single GridBC or ParticleBC command in scripts (or &lt;BCShape&gt; in XML files). Each boundary condition block can use any shape to select nodes or particles to get the boundary conditions.
+    * Contact and interface calculations improved (small but noticeable improvements)
+    * ContactPosition has new option that improves contact detection when using displacements
+    * Regions can set initial particle velocity using a function of position
+    * BMPRegion can set three Euler angles for 3D simulations of anisotropic materials by using three angle mask bit mapped files
+    * Added project and change source to allow compiling in Visual Studio on PC
     * Arc options for Rect and Oval when using shapes to set up mesh
+    * New Line and Arc shape for 2D problems in Line for 3D simulations
     * Cut command to allow nested shapes to add and remove particles
     * New &lt;MPMArchive&gt; command for XML input files
     * ThermalRamp custom task can set temperature field from an image file

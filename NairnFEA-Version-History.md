@@ -16,13 +16,13 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions currently in this project are as follows:
 
-  * Current main trunk
+  * Current main trunk (9 Apr 2017)
     * Working on NairnFEA 5.1
-    * Add project and change source to allow compiling in Visual Studio on PC
-    * Arc options for Rect and Oval when using shapes to set up mesh
+    * Added project and changed sources to allow compiling in Visual Studio on PC
+    * Added Line and Arc shapes and Arc options for Rect and Oval when using shapes to set up mesh
     * Cut command to allow nested shapes to add and more elements
 
-  * Version 5.0
+  * Version 5.0 (Dec 2016)
     * Major changes to version 4 to allow new `ConsistUnits` mode
 
   * Version\_10 (31 May 2015)

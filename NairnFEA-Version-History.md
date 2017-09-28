@@ -16,7 +16,7 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions currently in this project are as follows:
 
-  * Current main trunk (9 Apr 2017)
+  * Current main trunk (27 Sept 2017)
     * Working on NairnFEA 5.1
     * Added project and changed sources to allow compiling in Visual Studio on PC
     * Added Line and Arc shapes and Arc options for Rect and Oval when using shapes to set up mesh

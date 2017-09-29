@@ -14,11 +14,13 @@ public static final String versionReadable="Version 3.0.0";
 
 NairnFEAMPMViz was first imported to `GoogleCode.com` as version 3.0.0. The versions currently in this project are as follows:
 
-  * Current master branch, Version 7.0 (27 Sept 2017)
+  * Current master branch, Version 7.1 (27 Sept 2017)
     * Slider in movie plots to limit elongation that is plotted (useful in some liquid modeling)
     * Support for all new commands
+
+  * Version 7.0 (until April 2017)
+    * Support for all new commands
     * Internal scripting language improved
-    * Visualization of liquids with transformed particles limits about of deformation to improve visualizations at high deformation (which previously could degrade to "needles")
     * Command files automatically save before running (in future in may be a preference)
     * Support for running in Windows using DOS command line and Visual Studio builds
     * Add support for a special "bundle" folder

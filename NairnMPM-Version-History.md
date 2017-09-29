@@ -21,7 +21,7 @@ NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions c
     * Internal revisions to heat energy calculations and transport task methods. Heat energy calculations may change slightly. Transports task calculations (thermal and diffusion) should be identical but written to allow future improvements).
     * Various minor changes and improvements.
     * Switched to clang-mp compiler instead of Gcc when using XCode on Mac
-    * Update Visual Studio project for recent file changes
+    * Updated Visual Studio project for recent file changes
   * Version 12.0 (to 9 April 2016)
     * Grid and Particle boundary conditions are now all done with a single GridBC or ParticleBC command in scripts (or &lt;BCShape&gt; in XML files). Each boundary condition block can use any shape to select nodes or particles to get the boundary conditions.
     * Contact and interface calculations improved (small but noticeable improvements)

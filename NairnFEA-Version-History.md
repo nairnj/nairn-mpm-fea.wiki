@@ -18,6 +18,7 @@ NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions c
 
   * Current master branch, version 5.1 (27 Sept 2017)
     * Switch to clang-mp compiler instead of Gcc when using XCode on Mac
+    * Updated Visual Studio project for recent file changes
 
   * Version 5.1 (April 2017)
     * Working on NairnFEA 5.1

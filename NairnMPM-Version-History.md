@@ -17,6 +17,7 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
   * Current master branch, Version 12.1 (to 27 September 2017)
+    * ClampedNeohooken can run in elastic mode for modified co-rotated, neo-Hookean model
     * Two new contact laws - "AdhesiveFriction" and "LiquidContact"
     * Internal revisions to heat energy calculations and transport task methods. Heat energy calculations may change slightly. Transports task calculations (thermal and diffusion) should be identical but written to allow future improvements).
     * Various minor changes and improvements.

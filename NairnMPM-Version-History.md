@@ -16,7 +16,20 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
 
-  * Current master branch, Version 12.1 (to 27 September 2017)
+  * Current master branch, Version 13.0 (from 3 December 2018)
+    * Spline shape functions (B2Spline, BSGIMP, and B2CPDI)
+    * Initially deformed materials are allowed (to a limited extent)
+    * Better reading of bit map files
+    * RigidBC and RigidContact material types (old Rigid still works)
+    * Improved way to move crack surfaces
+    * Improved contact methods
+    * In contact, displacement check always true and contact by Vmin not used
+    * Improved Aniosotropic plastic material
+    * Revised traction methods
+    * Ideal gas improved and added artificial viscosity
+    * Tait liquid added artificial visocisity
+    * New expression options (and internal code rewritten)
+  * Version 12.1 (to 2 December 2018)
     * ClampedNeohooken can run in elastic mode for modified co-rotated, neo-Hookean model
     * Two new contact laws - "AdhesiveFriction" and "LiquidContact"
     * Internal revisions to heat energy calculations and transport task methods. Heat energy calculations may change slightly. Transports task calculations (thermal and diffusion) should be identical but written to allow future improvements).

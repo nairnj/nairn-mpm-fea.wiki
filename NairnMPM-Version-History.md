@@ -32,6 +32,7 @@ NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions c
     * Java app (NairnFEAMPMViz) update to support new features
     * CompareGlobal tool added
     * XCode project updated to use clang 7.0 and to build CompareGlobal tool
+    * VS projected undated for new code and added CompareGlobal sub project
   * Version 12.1 (to 2 December 2018)
     * ClampedNeohooken can run in elastic mode for modified co-rotated, neo-Hookean model
     * Two new contact laws - "AdhesiveFriction" and "LiquidContact"

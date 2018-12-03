@@ -21,14 +21,17 @@ NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions c
     * Initially deformed materials are allowed (to a limited extent)
     * Better reading of bit map files
     * RigidBC and RigidContact material types (old Rigid still works)
-    * Improved way to move crack surfaces
-    * Improved contact methods
+    * Improved way to move crack surfaces and updating stresses close to crack planes
+    * Improved contact methods and internal calculations
     * In contact, displacement check always true and contact by Vmin not used
-    * Improved Aniosotropic plastic material
+    * Improved Anisotropic plastic material
     * Revised traction methods
     * Ideal gas improved and added artificial viscosity
-    * Tait liquid added artificial visocisity
+    * Tait liquid added artificial viscosity
     * New expression options (and internal code rewritten)
+    * Java app (NairnFEAMPMViz) update to support new features
+    * CompareGlobal tool added
+    * XCode project updated to use clang 7.0 and to build CompareGlobal tool
   * Version 12.1 (to 2 December 2018)
     * ClampedNeohooken can run in elastic mode for modified co-rotated, neo-Hookean model
     * Two new contact laws - "AdhesiveFriction" and "LiquidContact"

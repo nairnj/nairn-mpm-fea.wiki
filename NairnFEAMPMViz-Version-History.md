@@ -14,7 +14,11 @@ public static final String versionReadable="Version 3.0.0";
 
 NairnFEAMPMViz was first imported to `GoogleCode.com` as version 3.0.0. The versions currently in this project are as follows:
 
-  * Current master branch, Version 7.1 (27 Sept 2017)
+  * Version 7.1 (3 December 2017)
+    * Support for new NairnMPM features
+    * Bug fixes and interface improvements
+
+  * Version 7.1 (27 Sept 2017)
     * Support for using ConsistentUnits mode in scripted input files
     * Slider in movie plots to limit elongation that is plotted (useful in some liquid modeling)
     * Support for all new commands

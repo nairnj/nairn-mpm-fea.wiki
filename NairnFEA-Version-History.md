@@ -1,6 +1,6 @@
 ## Introduction #
 
-This page gives brief history of the main changes in various version of the `NairnFEA` code engine.
+This page gives brief history of the main changes in various version of the `NairnFEA` code engine. The project started on google code, but when that stopped allowing updates, it was transferred to GitHub. The versions available on GitHub are since version 4, which was added 31 May 2015.
 
 ## Version in the Code #
 
@@ -14,7 +14,7 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 ## Version History #
 
-NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions currently in this project are as follows:
+The versions currently in this project are as follows:
 
   * Current master branch, version 5.2 (From 17 August 2019)
     * Rewrote code for expression including more function options
@@ -37,7 +37,7 @@ NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions c
   * Version 5.0 (Dec 2016)
     * Major changes to version 4 to allow new `ConsistUnits` mode
 
-  * Version\_10 (31 May 2015)
+  * Version 4.0 (31 May 2015)
     * Has NairnFEA 4.0.0
 
   * Release-5.0 (9 Feb 2014): On Jan 14, 2014, an OpenMP branch replaced the main trunk for this release. That branch was started on April 2, 2013 to make parallel code. The FEA parallelization was done in August.

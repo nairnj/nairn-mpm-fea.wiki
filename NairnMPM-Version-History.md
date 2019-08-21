@@ -14,8 +14,26 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 ## Version History #
 
-NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions currently in this project are as follows:
+The versions currently in this project are as follows:
 
+  * Current master branch, Version 14.1 (from 17 August 2019)
+    * IsoSoftening material to do anisotropic damage mechanics modeling
+    * Softening and Damage initiation laws for use with IsoSoftening
+    * XPIC(k) methods for noise reduction and stabilization
+    * New spline-based shape function (B2CPDI, B2GIMP, and B2SPLINE)
+    * CPDI and B2CPDI shape functions can be truncated (CPDIrcrit command) to work in parallel even with large deformations.
+    * A methods to exactly integrate tractions is available (ExactTractions command)
+    * Global archive can archive decohesions (that occur in damage mechanics) and can archive tracer particles
+    * Expression rewritten and have many new function options
+    * Removed fraction PIC options - use Periodic XPIC instead
+    * Improved imperfect interfaces improved when have large tangential deformation
+    * VTKArchive adds selectMaterial and the output files work better in ParaView
+    * Two new contact options, displacement only mode and interfacial stiffness parameter DC, but not recommended except in unusual cases
+    * The Mie-Gruneisen equation of state materials work better at large compression
+    * The Johnson Cook yielding hardening law has two new parameters
+    * Boundary conditions using RigidBC particles are improved
+    * A new velocity wall boundary condition that can sent boundary gradient too is available
+    * Viscoelastic material was improved. The linear pressure law was returned to small-strain methods and enhanced to allow plane stress simulations. Also fixed small error in dissipated energy calculations
   * Current master branch, Version 13.0 (from 3 December 2018)
     * Spline shape functions (B2Spline, BSGIMP, and B2CPDI)
     * Initially deformed materials are allowed (to a limited extent)
@@ -90,7 +108,7 @@ NairnMPM was first imported to `GoogleCode.com` as version 7.2.0. The versions c
     * Global archiving of contact force can get force on one material
     * Global and VTK archiving for deformation gradient
 
-  * Version\_10 (31 May 2015)
+  * Version 10 (31 May 2015)
     * Has NairnMPM 10.x
     * Added two new damping options - particle damping and PIC damping; the later can also run simulations with mixed FLIP/PIC style updates. In making this change, also changed the way grid damping is implemented, but it should not make much of a difference.
     * Mooney can take E and nu OR K and G1. HEIsotropic and HEMGEOSMaterial can take G or G1.

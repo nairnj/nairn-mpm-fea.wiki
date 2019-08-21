@@ -4,11 +4,7 @@ This page gives brief history of the main changes in various version of the Nair
 
 ## Version in the Code #
 
-The version number is codeed using a static variable for the `NairnFEAMPMViz` class:
-
-```
-public static final String versionReadable="Version 3.0.0";
-```
+The version number is codeed using a static variable passed the super() construction in the the `NairnFEAMPMViz` class. Changing this variable changes the version number.
 
 ## Version History #
 

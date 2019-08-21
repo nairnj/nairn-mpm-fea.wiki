@@ -11,7 +11,7 @@ The version number is codeed using a static variable passed the super() construc
 The versions currently in this project are as follows:
 
   * Version 7.3 (17 Augest 2019)
-    * Support for new NairnMPM features
+    * Support for new NairnMPM and NairnFEA features
     * Bug fixes and interface improvements
 
   * Version 7.1 (3 December 2018)

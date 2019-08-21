@@ -18,22 +18,22 @@ The versions currently in this project are as follows:
 
   * Current master branch, Version 14.1 (from 17 August 2019)
     * IsoSoftening material to do anisotropic damage mechanics modeling
-    * Softening and Damage initiation laws for use with IsoSoftening
+    * Softening and Damage initiation laws for use with IsoSoftening material
     * XPIC(k) methods for noise reduction and stabilization
-    * New spline-based shape function (B2CPDI, B2GIMP, and B2SPLINE)
+    * B2GIMP can be used in axisymmetric modeling (but appears unstable near the origin - use B2CPDI instead)
     * CPDI and B2CPDI shape functions can be truncated (CPDIrcrit command) to work in parallel even with large deformations.
-    * A methods to exactly integrate tractions is available (ExactTractions command)
+    * A method to exactly integrate tractions is available (ExactTractions command), but difficult to see any improvement over prior methods.
     * Global archive can archive decohesions (that occur in damage mechanics) and can archive tracer particles
-    * Expression rewritten and have many new function options
-    * Removed fraction PIC options - use Periodic XPIC instead
-    * Improved imperfect interfaces improved when have large tangential deformation
+    * Expressions have added some new function options
+    * Removed fraction PIC options - use Periodic XPIC custom tasks instead
+    * Imperfect interfaces improved when have large tangential deformation
     * VTKArchive adds selectMaterial and the output files work better in ParaView
-    * Two new contact options, displacement only mode and interfacial stiffness parameter DC, but not recommended except in unusual cases
-    * The Mie-Gruneisen equation of state materials work better at large compression
-    * The Johnson Cook yielding hardening law has two new parameters
+    * Two new contact options - displacement only mode and interfacial stiffness parameter DC. This provide options, but not recommended for general use. They are off by default
+    * The Mie-Gruneisen equation of state materials work better at large compression (although should be used in conjunction with AdjustTimeStep custom task to insure stability).
+    * The Johnson Cook hardening law has two new parameters
     * Boundary conditions using RigidBC particles are improved
     * A new velocity wall boundary condition that can sent boundary gradient too is available
-    * Viscoelastic material was improved. The linear pressure law was returned to small-strain methods and enhanced to allow plane stress simulations. Also fixed small error in dissipated energy calculations
+    * Viscoelastic material was improved. The linear pressure law was returned to small-strain methods and enhanced to allow plane stress simulations. A small error in dissipated energy calculations was fixed
 
   * Current master branch, Version 13.0 (from 3 December 2018)
     * Spline shape functions (B2Spline, BSGIMP, and B2CPDI)

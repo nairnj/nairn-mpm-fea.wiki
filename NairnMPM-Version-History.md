@@ -1,6 +1,6 @@
 ## Introduction #
 
-This page gives brief history of the main changes in various version of the `NairnMPM` code engine. The project started on google code, but when that stopped allowing updates, it was transferred to GitHub. The version available on GitHub on since version 10, which was added 31 May 2015.
+This page gives brief history of the main changes in various version of the `NairnMPM` code engine. The project started on google code, but when that stopped allowing updates, it was transferred to GitHub. The versions available on GitHub on since version 10, which was added 31 May 2015.
 
 ## Version in the Code #
 
@@ -34,6 +34,7 @@ The versions currently in this project are as follows:
     * Boundary conditions using RigidBC particles are improved
     * A new velocity wall boundary condition that can sent boundary gradient too is available
     * Viscoelastic material was improved. The linear pressure law was returned to small-strain methods and enhanced to allow plane stress simulations. Also fixed small error in dissipated energy calculations
+
   * Current master branch, Version 13.0 (from 3 December 2018)
     * Spline shape functions (B2Spline, BSGIMP, and B2CPDI)
     * Initially deformed materials are allowed (to a limited extent)

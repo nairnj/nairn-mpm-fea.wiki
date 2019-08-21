@@ -1,6 +1,6 @@
 ## Introduction #
 
-This page gives brief history of the main changes in various version of the `NairnMPM` code engine.
+This page gives brief history of the main changes in various version of the `NairnMPM` code engine. The project started on google code, but when that stopped allowing updates, it was transferred to GitHub. The version available on GitHub on since version 10, which was added 31 May 2015.
 
 ## Version in the Code #
 

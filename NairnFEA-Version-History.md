@@ -16,7 +16,11 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 NairnFEA was first imported to `GoogleCode.com` as version 2.7.0. The versions currently in this project are as follows:
 
-  * Current master branch, version 5.2 (From 3 December 2018)
+  * Current master branch, version 5.2 (From 17 August 2019)
+    * Rewrote code for expression including more function options
+    * No other substantial changes (ans same version number
+
+  * Version 5.2 (3 December 2018)
     * Switch to clang-mp 7.0 compiler instead of Gcc when using XCode on Mac
     * Redid expressions in internal code and added some new options
 

@@ -8,7 +8,7 @@ The computational mechanics code engines included in the projected called `Nairn
 
 The steps for getting started are
 
-  1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Download_Source_Code'>Download the Project</a>
+  1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Download_Source_Code'>Download the Project</a>  (which often means to clone with project)
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Compile_the_Code_Engines'>Compile the Code Engines</a>
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Options_for_Running_Calculations'>Run Calculations</a>
   1. <a href='http://osupdocs.forestry.oregonstate.edu/index.php/Main_Page#Visualization'>Visualizing Results</a>

@@ -1,10 +1,10 @@
 ## Introduction #
 
-This page give s brief history of the main changes in various version of the `NairnFEAMPMViz` Java application.
+This page gives brief history of the main changes in various version of the NairnFEA code engine. The project started on google code, but when that stopped allowing updates, it was transferred to GitHub. The versions available on GitHub are since version 6.1, which was added 31 May 2015.
 
 ## Version in the Code #
 
-The version number is code using a static variable for the `NairnFEAMPMViz` class:
+The version number is codeed using a static variable for the `NairnFEAMPMViz` class:
 
 ```
 public static final String versionReadable="Version 3.0.0";
@@ -12,9 +12,13 @@ public static final String versionReadable="Version 3.0.0";
 
 ## Version History #
 
-NairnFEAMPMViz was first imported to `GoogleCode.com` as version 3.0.0. The versions currently in this project are as follows:
+The versions currently in this project are as follows:
 
-  * Version 7.1 (3 December 2017)
+  * Version 7.3 (17 Augest 2019)
+    * Support for new NairnMPM features
+    * Bug fixes and interface improvements
+
+  * Version 7.1 (3 December 2018)
     * Support for new NairnMPM features
     * Bug fixes and interface improvements
 
@@ -37,7 +41,7 @@ NairnFEAMPMViz was first imported to `GoogleCode.com` as version 3.0.0. The vers
     * Changed MPM particle and mesh plots to plot energy density (per unit volume) instead of total energy. Time plots to get energy of all particle still get total energy.
     * Mass plot option change to density, which changes due to deformation.
 
-  * Version\_10 (31 May 2015)
+  * Version 6.1 (31 May 2015)
     * Has NairnFEAMPMViz 6.1.0
     * A new scripted control option can control operation of the NairnFEAMPMViz app such as to run multiple simulations and save the results. See new help topic on the scripting language.
     * Additions to commands language

@@ -1,6 +1,6 @@
 ## Quick Start ##
 
-To try out the compiled project without cloning the project and compiling all binaries, you can download a complete package that can run  and visualize calculations. If the quick starts gets you interested, it is best then clone the project, compile binaries, and use those versions in future work. This approach is easier to update to the latest versions.
+To try out the compiled project without cloning the project and compiling all binaries, you can download a complete package that can run  and visualize calculations. If the quick starts gets you interested, it is best then clone the project, compile binaries, and use those versions in future work. This approach is easier to update to the latest version.
 
 ## **NairnFEAMPM** - A Complete MacOS Package ##
 

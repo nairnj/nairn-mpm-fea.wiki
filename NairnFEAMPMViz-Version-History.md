@@ -10,7 +10,12 @@ The version number is codeed using a static variable passed the super() construc
 
 The versions currently in this project are as follows:
 
-  * Version 7.3 (17 Augest 2019)
+  * Version 7.4 (1 September 2019)
+    * Added Examples submenu to try various calculations
+    * Fixed units for plotting crack tip J and K when in ConsistentUnits mode
+    * ReverseLoad custom tasks can use text options for "style" parameter (as documented)
+
+  * Version 7.3 (17 August 2019)
     * Support for new NairnMPM and NairnFEA features
     * Bug fixes and interface improvements
 

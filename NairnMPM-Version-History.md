@@ -16,6 +16,10 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
+
+  * Current master branch, Version 15.0 (from 1 January 2021)
+    * Add FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM similations by using the updated PeriodicXPIC custom task.
+
   * Current master branch, Version 14.1 (from 17 August 2019)
     * IsoSoftening material to do anisotropic damage mechanics modeling
     * Softening and Damage initiation laws for use with IsoSoftening material

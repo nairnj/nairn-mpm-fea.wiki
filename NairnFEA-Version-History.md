@@ -16,8 +16,8 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, version 5.2 (From 17 August 2019)
-    * No other substantial changes (and same version number)
+  * Current master branch, version 6.0 (From 1 January 2021)
+    * Features that read BMP files can now read more style of those files.
 
   * Version 5.2 (3 December 2018)
     * Switch to clang-mp 7.0 compiler instead of Gcc when using XCode on Mac

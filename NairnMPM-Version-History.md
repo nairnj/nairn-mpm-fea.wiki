@@ -19,6 +19,13 @@ The versions currently in this project are as follows:
 
   * Current master branch, Version 15.0 (from 1 January 2021)
     * Add FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM similations by using the updated PeriodicXPIC custom task.
+    * Many improvements to traction laws used to model cohesive zones a crack. One new traction law, called MixedModeTraction, is based on a submitted paper it provides and new (and improved) methods for modeling mixed-mode failure with cohesive zones. I fixed limitation of all prior models, inclouding models used in finite element analysis (and implemented in commercial software like Abaqus). I paper on this new model is submitted.
+    * A material property allowsCrack lets selected material ignore cracks. They can be used for modeling one material inside a crack in other other material such as to modeling cutting with a tool or hydraulic fracturing with a liquid.
+    * Select4ed  material types can model poroelasticity (as another variant of transport property modeling)
+    * Many additions for modeling using aniostropic damage mechanics
+      * A new material (IsoPlasticSoftening) that combines plasticity with damage mechanics
+      * A new option to couple damage mechanics evolution that appears more realistic (publication in preparation)
+      * A custom task to delete damage particles (which sometimes helps in simulations). This task can also delete material points after a certain time (which is useful in creating some boundary conditions).
 
   * Current master branch, Version 14.1 (from 17 August 2019)
     * IsoSoftening material to do anisotropic damage mechanics modeling

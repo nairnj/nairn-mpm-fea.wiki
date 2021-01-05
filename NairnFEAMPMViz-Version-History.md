@@ -10,6 +10,12 @@ The version number is codeed using a static variable passed the super() construc
 
 The versions currently in this project are as follows:
 
+  * Version 8.0 (4 January 2021)
+    * Update to support all new features in NairnMPM
+    * New color maps for plots
+    * New plotting options for new variables that can be archived
+    * Mesh plots can plot particle values along horizontal or vertical lines through the mesh
+
   * Version 7.4 (1 September 2019)
     * Added Examples submenu to try various calculations
     * Fixed units for plotting crack tip J and K when in ConsistentUnits mode

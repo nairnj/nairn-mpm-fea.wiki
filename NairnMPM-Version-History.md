@@ -16,18 +16,42 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
-
   * Current master branch, Version 15.0 (from 1 January 2021)
-    * Add FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM similations by using the updated PeriodicXPIC custom task.
-    * Many improvements to traction laws used to model cohesive zones a crack. One new traction law, called MixedModeTraction, is based on a submitted paper it provides and new (and improved) methods for modeling mixed-mode failure with cohesive zones. I fixed limitation of all prior models, inclouding models used in finite element analysis (and implemented in commercial software like Abaqus). I paper on this new model is submitted.
-    * A material property allowsCrack lets selected material ignore cracks. They can be used for modeling one material inside a crack in other other material such as to modeling cutting with a tool or hydraulic fracturing with a liquid.
-    * Select4ed  material types can model poroelasticity (as another variant of transport property modeling)
-    * Many additions for modeling using aniostropic damage mechanics
-      * A new material (IsoPlasticSoftening) that combines plasticity with damage mechanics
-      * A new option to couple damage mechanics evolution that appears more realistic (publication in preparation)
+    * Add FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM simulations by using the updated `PeriodicXPIC` custom task.
+    * Many improvements to traction laws used to model cohesive zones a crack. One new traction law, called `MixedModeTraction`, is based on a submitted paper it provides a new (and improved) method for modeling mixed-mode failure with cohesive zones. It fixes limitations of all prior models, including models used in finite element analysis (and implemented in commercial software like Abaqus). A paper on this new model is submitted.
+    * Cracks can define a custom traction laws to be inserted when the crack propagates (it can override some previous methods and neede to allow some new simulation options).
+    * A single MPM simulation can vary the number of material points per element in different regions.
+    * A material property `allowsCracks` lets selected materials ignore cracks. It can be used for modeling one material inside a crack in another material such as to model cutting with a tool or hydraulic fracturing with a liquid.
+    * Selected  material types can model poroelasticity (as another variant of transport property modeling). All archiving options for concentration when doing diffusion calculations can now archive pore pressure results when doing poroelaticity calculations. Similar, all concentration boundary conditions have corresponding poroelasticity boundary conditions.
+    * Many additions for modeling using anisotropic damage mechanics:
+      * A new material (`IsoPlasticSoftening`) was added that combines plasticity with damage mechanics.
+      * A new option to couple damage mechanics evolution that appears more realistic (publication in preparation).
       * A custom task to delete damage particles (which sometimes helps in simulations). This task can also delete material points after a certain time (which is useful in creating some boundary conditions).
+    * `LeaveLimit` and `DeleteLimit` commands provide new options for dealing with particles that leave the grid or develop `NaN` values.
+    * `HillPlastic` material added two new options for hardening functions.
+    * `HEMGEOSMaterial` added two new options for handling tensile loading.
+    * New archiving options
+      * Can archive history variables 1 to 19 (previously could only archive 1 to 4).
+      * New traction laws added more history variables and you can archive traction history 1 to 10.
+      * A new `czmDisp` option archives total dissipated energy per unit area by cohesive zones on crack particles.
+      * Global archiving can track a crack's length or debonded length.
+      * Global archiving can follow tracer particles.
+      * ExtractMPM was update to support all new archiving options.
+    * A new `RestartScaling` command will restart a time step if an implied displacement in extrapolated nodal values look too large.
+    * The `AdjustTimeStep` was improved (parallelized) and added a `maxIncrease` parameter to be used in conjunction with the new `RestartScaling` option.
+    * The default contact methods is now based on logistic regression (based on a now-published paper).
+    * Non-regression contact methods were found to be inaccurate when using spline shape function methods and the contact law needed contact area (_e.g._, `AdhesiveContact` or imperfect interfaces). This issue was fixed.
+    * A `ReverseLoad` custom task can now be triggered on debonded crack length.
+    * Artificial viscosity support added for more materials.
+    * Various features that read BMP files can now read more styles of those files.
+    * `ThermalRamp` was changed to `PropertyRamp` and can ramp up more properties and can ramp based on BMP file data.
+    * An experimental method to model generalized plane stress or plane strain in MPM is implemented for `Isotropic` materials.
+    * A new `cdfinv(p)` function for expressions returns inverse to the cumulative normal distribution function.
+    * Various bug fixes, such as:
+      * Grid damping was broken and is now fixed.
+      * Damage mechanics would mistakenly cool because crack opening was misinterpreted as elastic dilation. The issue is fixed.
 
-  * Current master branch, Version 14.1 (from 17 August 2019)
+  * Version 14.1 (from 17 August 2019)
     * IsoSoftening material to do anisotropic damage mechanics modeling
     * Softening and Damage initiation laws for use with IsoSoftening material
     * XPIC(k) methods for noise reduction and stabilization
@@ -46,7 +70,7 @@ The versions currently in this project are as follows:
     * A new velocity wall boundary condition that can sent boundary gradient too is available
     * Viscoelastic material was improved. The linear pressure law was returned to small-strain methods and enhanced to allow plane stress simulations. A small error in dissipated energy calculations was fixed
 
-  * Current master branch, Version 13.0 (from 3 December 2018)
+  * Version 13.0 (from 3 December 2018)
     * Spline shape functions (B2Spline, BSGIMP, and B2CPDI)
     * Initially deformed materials are allowed (to a limited extent)
     * Better reading of bit map files

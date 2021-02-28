@@ -16,8 +16,10 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, Version 15.0 (from 1 January 2021)
-    * Add FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM simulations by using the updated `PeriodicXPIC` custom task.
+  * Current master branch, Version 15.0 (from 1 January 2021, latest 27 February 2021)
+    * Viscoelastic material added time-dependent bulk modulus and both time-temperature and time-solvent superposition options.
+    * PropertyRamp custom tasks added exponential option for the ramp shape.
+    * Added FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM simulations by using the updated `PeriodicXPIC` custom task.
     * Many improvements to traction laws used to model cohesive zones a crack. One new traction law, called `MixedModeTraction`, is based on a submitted paper it provides a new (and improved) method for modeling mixed-mode failure with cohesive zones. It fixes limitations of all prior models, including models used in finite element analysis (and implemented in commercial software like Abaqus). A paper on this new model is submitted.
     * Cracks can define a custom traction laws to be inserted when the crack propagates (it can override some previous methods and neede to allow some new simulation options).
     * A single MPM simulation can vary the number of material points per element in different regions.

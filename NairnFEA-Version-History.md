@@ -16,8 +16,13 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, version 6.0 (From 1 January 2021)
-    * Features that read BMP files can now read more style of those files.
+  * Current master branch, Version 7.0 (From 4 February 2023)
+    * Mostly minor changes
+    * "Transverse 1" and "Transverse 2" consolidated into one material type
+    * Features that read BMP files can now read plain-text spreadsheets too.
+
+  * Version 6.0 (From 1 January 2021)
+    * Features that read BMP files can now read more styles of those files.
 
   * Version 5.2 (3 December 2018)
     * Switch to clang-mp 7.0 compiler instead of Gcc when using XCode on Mac

@@ -10,6 +10,12 @@ The version number is codeed using a static variable passed the super() construc
 
 The versions currently in this project are as follows:
 
+  * Version 10.0 (4 February 2023)
+    * Update to support all new features in NairnMPM and NairnFEA
+    * Visual interface to running ExtractMPM to export particle data to VTK files
+    * Much enhanced internal scripting methods
+    * Other features and bug fixes (not carefully documented)
+
   * Version 8.0 (4 January 2021)
     * Update to support all new features in NairnMPM
     * New color maps for plots

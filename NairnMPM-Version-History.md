@@ -17,7 +17,7 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 The versions currently in this project are as follows:
 
   * Current master branch, Version 16.0 (from 4 February 2023)
-    * Many changes since last posting. The following last many (but maybe not all) changes.
+    * Many changes since last posting. The following lists many (but maybe not all) changes.
     * FMPM options were added to improve modeling of transport equations
       * An extra option to avoid numerical diffusiong is to blend ransport FMPM with FLIP
     * Tartan Grid with option for unequal elements sizes in the background grid.  

@@ -19,7 +19,6 @@ The versions currently in this project are as follows:
   * Current master branch, Version 7.0 (From 4 February 2023)
     * Mostly minor changes
     * "Transverse 1" and "Transverse 2" consolidated into one material type
-    * Features that read BMP files can now read plain-text spreadsheets too.
 
   * Version 6.0 (From 1 January 2021)
     * Features that read BMP files can now read more styles of those files.

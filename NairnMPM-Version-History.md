@@ -16,8 +16,34 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, Version 15.0 (from 1 January 2021, latest 27 February 2021)
-    * Viscoelastic material added time-dependent bulk modulus and both time-temperature and time-solvent superposition options.
+  * Current master branch, Version 16.0 (from 4 February 2023)
+    * Many changes since last posting. The following last many (but maybe not all) changes.
+    * FMPM options were added to improve modeling of transport equations
+      * An extra option to avoid numerical diffusiong is to blend ransport FMPM with FLIP
+    * Tartan Grid with option for unequal elements sizes in the background grid.  
+    * Load Control custom to allow PID control of rigid block applied forces
+    * Reservoir of Particles. Used when deleting particle and to support custom tasks injecting particles
+    * Fluid Source custom tasks added to inject particles from the reservoir
+    * Custom Patching of grid to optimize parallelization.
+    * Archiving particle sizes to help in some visualization and VTK exports.
+    * ExtractMPM updated to new archiving options and can be run is menu command in NairnFEAMPM and NairnFEAMPMViz apps.
+    * Particles can change size and visualization tracks it
+      * Not used by built in features, but available to those writing custom tasks
+    * Cubic softening law added k parameter to set slope after initiation  
+    * New double exponential softening law
+    * IsoPlasticity and IsoPlasticSoftening materilas improved plane stress methods
+    * Weibull distribution for softening materials
+    * Pressure dependent shear strength in isotropic softening
+    * Property ramp input using text files
+    * Two Hill plasticity styles and a new one is the default
+      * Added alphaMax for exponential softening
+    * TrackError custom tasks added
+    * Reverse Load custom tasks can trigger on passing a peak value
+    * swapz used to swap axes for all transversly isotropic and orthotropic materials
+    * Improved ideal gas modeling and added option to do van der Waals gas modeled
+
+  * Version 15.0 (27 February 2021)
+    * Viscoelastic material added time-dependent bulk modulus and time-temperature superposition options.
     * PropertyRamp custom task added exponential option for the ramp shape.
     * Added FMPM (now published) for MPM with an approximate full mass matrix. The FMPM methods can be used for modeling of transport properties as well. Run FMPM simulations by using the updated `PeriodicXPIC` custom task.
     * Many improvements to traction laws used to model cohesive zones a crack. One new traction law, called `MixedModeTraction`, is based on a submitted paper it provides a new (and improved) method for modeling mixed-mode failure with cohesive zones. It fixes limitations of all prior models, including models used in finite element analysis (and implemented in commercial software like Abaqus). A paper on this new model is submitted.

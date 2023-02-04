@@ -4,7 +4,7 @@ To try out the compiled project without cloning the project and compiling all bi
 
 ## **NairnFEAMPM** - A Complete MacOS Package ##
 
-If you are working on a Mac computer, the best way to run is to download the <a href='http://osupdocs.forestry.oregonstate.edu/index.php/NairnFEAMPM'><b>NairnFEAMPM</b></a> application. This application used be self-contained with all needed code engines, but recent MacOS "features" and security rules have made that process impossible (or at least I cannot figure out what they are doing). The first step when using this application, therefore, is to install and compile all needed binaries. See the application has help on "Installing Binaries" for details.
+If you are working on a Mac computer, the best way to run is to download the <a href='http://osupdocs.forestry.oregonstate.edu/index.php/NairnFEAMPM'><b>NairnFEAMPM</b></a> application. This application used be self-contained with all needed code engines, but recent MacOS "features" and security rules have made that process impossible (or at least I cannot figure out what they are doing). The first step when using this application, therefore, is to install and compile all needed binaries. See the application help on "Installing Binaries" for details.
 
 ## **NairnFEAMPMViz** - A Complete Java Package ##
 

@@ -35,7 +35,6 @@ The versions currently in this project are as follows:
     * Weibull distribution for softening materials
     * Pressure dependent shear strength in isotropic softening
     * Property ramp input using text files
-    * `BMPRegion` can read from text files
     * Hill plasticity add new method (`HillStyle` parameter) and a new one is now the default.
       * Added `alphaMax` for exponential softening
     * `TrackError` custom tasks added

@@ -10,6 +10,11 @@ The version number is codeed using a static variable passed the super() construc
 
 The versions currently in this project are as follows:
 
+  * Version 10.0 fixes (2 March 2023)
+    * Fixed bug setting stress-free concentration in diffusion calculations
+    * Add missing cursor icons to zoom in and out of movie plot windows
+    * Other minor fixes and new jar file
+
   * Version 10.0 (4 February 2023)
     * Update to support all new features in NairnMPM and NairnFEA
     * Visual interface to running ExtractMPM to export particle data to VTK files

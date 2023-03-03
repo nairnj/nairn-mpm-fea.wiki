@@ -16,6 +16,12 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
+  * Current master branch, Version 16.0 fixes (from 2 March 2023)
+    * Fixed bug that broke concentration flux boundary conditions
+    * VTKArchive custom task can now save history date and can pick alternate names for quantities
+    * Diffusion can optionally allow c/csat to exceed 1 (i.e, to reinterpreting meaning of csat as a reference state instead of a saturation state)
+    * Pressure traction law updated for an issue related to zero crack opening displacement
+
   * Current master branch, Version 16.0 (from 4 February 2023)
     * Viscoelaticity material improved to work better if rotations occur and minor bug fixes in energy calculations.
     * Many changes first posted on 4 FEB 2023 and the following lists most (but maybe not all) changes. Changes above were posted after that date.

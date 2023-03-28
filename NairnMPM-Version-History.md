@@ -21,6 +21,7 @@ The versions currently in this project are as follows:
     * VTKArchive custom task can now save history date and can pick alternate names for quantities
     * Diffusion can optionally allow c/csat to exceed 1 (i.e, to reinterpreting meaning of csat as a reference state instead of a saturation state)
     * Pressure traction law updated for an issue related to zero crack opening displacement
+    * Added mod(x,y) for remainder of x/y for user-defined functions
 
   * Current master branch, Version 16.0 (from 4 February 2023)
     * Viscoelaticity material improved to work better if rotations occur and minor bug fixes in energy calculations.

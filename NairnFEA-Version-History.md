@@ -16,7 +16,11 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, Version 7.0 (From 4 February 2023)
+  * Current master branch, Version 7.0 (From 28 November 2023)
+    * Updates only in code common to MPM code
+    * New option for reading text files instead of BMP files
+
+  * Version 8.0 (From 4 February 2023)
     * Mostly minor changes
     * "Transverse 1" and "Transverse 2" consolidated into one material type
     * Added mod(x,y) for use in user-defined functions

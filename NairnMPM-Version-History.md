@@ -17,7 +17,28 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 The versions currently in this project are as follows:
 
   * Current master branch, Version 17.0 fixes (from 28 November 2023)
-    * More details coming later today
+    * VTKArchive custom tasks
+      * Can save history variables
+      * Can use quantity:name to get alternate name into the VTK files
+    * Multiple diffusion options for other transport processes
+      * Concentration and ConcentrationFlux BCs extended for other transport
+    * New material types
+      * IsoDamageMech - isotropic or scalar damage mechanics modeling
+      * IsoPhaseFieldSoftening - phase field fracture modeling
+      * PhaseFieldDiffusion - custom task to implement phase field fracture modeling
+      * TIViscoelastic - transversly isotropic viscoelastic material
+    * PhaseField and Damage commands to add initial conditions
+    * PeriodicXPIC custom tasks update for handle extra transport options
+    * New hashing methods used to speed up multiple crack simulations
+    * New methods to find J integral for interacting and intersection cracks
+      * Paper submitted soon
+    * FluidSource - custom tasks to inject fluid into a problem
+    * Reservoir of particles - option to support options like FluidSource custom task
+    * Spline2D - code for future uses
+    * Global archive expanded
+      * Archive extra transport
+      * Archive concentration fluxes
+      * Archive reservoir size
 
   * Version 16.0 fixes (from 2 March 2023)
     * Fixed bug that broke concentration flux boundary conditions

@@ -16,7 +16,10 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, Version 16.0 fixes (from 2 March 2023)
+  * Current master branch, Version 17.0 fixes (from 28 November 2023)
+    * More details coming later today
+
+  * Version 16.0 fixes (from 2 March 2023)
     * Fixed bug that broke concentration flux boundary conditions
     * VTKArchive custom task can now save history date and can pick alternate names for quantities
     * Diffusion can optionally allow c/csat to exceed 1 (i.e, to reinterpreting meaning of csat as a reference state instead of a saturation state)

@@ -10,6 +10,11 @@ The version number is codeed using a static variable passed the super() construc
 
 The versions currently in this project are as follows:
 
+  * Version 11.0 (28 November 2023)
+    * New version to work with update code - commands and help
+    * Unified window with particle and mesh plots in window panel
+    * 2D plots still open in new windows
+
   * Version 10.0 fixes (2 March 2023)
     * Fixed bug setting stress-free concentration in diffusion calculations
     * Add missing cursor icons to zoom in and out of movie plot windows

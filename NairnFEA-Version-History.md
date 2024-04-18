@@ -18,6 +18,7 @@ The versions currently in this project are as follows:
 
   * Current master branch, Version 9.0 (From 17 April 2024)
     * Updates only in code common to MPM code
+    * A RandSeed command in the Header element can specify a random number seed to help in developing stochastic modeling based on damage mechanics materials or if you use expressions that use random numbers
 
   * Current master branch, Version 8.0 (From 28 November 2023)
     * Updates only in code common to MPM code

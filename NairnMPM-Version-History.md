@@ -16,12 +16,23 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
+  * Current master branch, Version 18.0 fixes (from 17 April 2024)
+    * New material types
+      * TransIsoSoftening - anisotropic damage mechanics modeling for a transversely isotropic material
+      * OrthoSoftening - anisotropic damage mechanics modeling for an orthotropic material
+      * OrthoPlasticSoftening - combined anisotropic damage mechanics and Hill plasticity modeling for an orthotropic material
+    * New failure surfaces (TIFailureSurface and OrthoFailureSurface) to support the new damage mechanics materials
+    * Both Viscoelasticity and TIViscoelasticity were rewritten to use a new approach that allows them to model temperature and moisture dependent initial elastic properties.
+    * Angular momentum and angular velocity archiving now includes rotational motion of individual particles about their center of mass by evaluating their velocity gradient
+    * A RandSeed command in the Header element can specify a random number seed to help in developing stochastic modeling based on damage mechanics materials or if you use expressions that use random numbers
+    * TrackError custom task was improved (and bug fixes)
+
   * Current master branch, Version 17.0 fixes (from 28 November 2023)
     * New material types
       * IsoDamageMech - isotropic or scalar damage mechanics modeling
       * IsoPhaseFieldSoftening - phase field fracture modeling
       * PhaseFieldDiffusion - custom task to implement phase field fracture modeling
-      * TIViscoelastic - transversly isotropic viscoelastic material
+      * TIViscoelastic - transversely isotropic viscoelastic material
     * PhaseField and Damage commands to add initial conditions
     * Multiple diffusion options for other transport processes
       * Concentration and ConcentrationFlux BCs extended for other transport

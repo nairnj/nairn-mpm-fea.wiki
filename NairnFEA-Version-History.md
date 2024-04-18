@@ -16,6 +16,9 @@ The version number is coded in the constructor of the `NairnFEA.cpp` class:
 
 The versions currently in this project are as follows:
 
+  * Current master branch, Version 9.0 (From 17 April 2024)
+    * Updates only in code common to MPM code
+
   * Current master branch, Version 8.0 (From 28 November 2023)
     * Updates only in code common to MPM code
     * New option for reading text files instead of BMP files

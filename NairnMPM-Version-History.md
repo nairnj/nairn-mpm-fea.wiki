@@ -28,7 +28,10 @@ The versions currently in this project are as follows:
       * These feature functionally equivalent, but code much easy to follow
       * Add new methods to make contact and imperfect interfaces work when using FMPM or any order
     * Code for interacting cracks extensively modified and tested.
-      * See <a href="http://www.cof.orst.edu/cof/wse/faculty/Nairn/papers/InteractingCracks.pdf">paper on interacting cracks</a>. 
+      * See <a href="http://www.cof.orst.edu/cof/wse/faculty/Nairn/papers/InteractingCracks.pdf">paper on interacting cracks</a>.
+    * Anisotropic plasticity methods were extended to all plane stress calculations.
+    * Cohesive zone methods were improved to handle elastic/brittle traction laws.
+    * CustomThermalRamp custom tasks improved when using position-independent functions 
 
   * Version 18.0 fixes (from 17 April 2024)
     * New material types

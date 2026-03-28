@@ -16,7 +16,21 @@ The version number is coded in the constructor of the `NairnMPM.cpp` class:
 
 The versions currently in this project are as follows:
 
-  * Current master branch, Version 18.0 fixes (from 17 April 2024)
+  * Version 19.0 fixes (from 27 March 2026)
+    * All FMPM Code revised (details will be in future publication). Major effect are:
+      * Resolved all conflicts with grid-based velocity boundary conditions.
+      * Resolved all issues with contact mechanics and imperfect interface modeling
+      * FMPM can is now compatible with all such lumped-mass features
+      * FMPM methods for transport model as revised and made compatible with grid based boundary conditions
+    * Contact and Imperfect Interface code revised and simplied
+      * Remove unused methods that were only for comparison to good methods
+      * Rewrote imperfect interfaces and added Morse potential as example of a non-linear interface
+      * These feature functionally equivalent, but code much easy to follow
+      * Add new methods to make contact and imperfect interfaces work when using FMPM or any order
+    * Code for interacting cracks extensively modified and tested.
+      * See published paper linked 
+
+  * Version 18.0 fixes (from 17 April 2024)
     * New material types
       * TransIsoSoftening - anisotropic damage mechanics modeling for a transversely isotropic material
       * OrthoSoftening - anisotropic damage mechanics modeling for an orthotropic material
@@ -27,7 +41,7 @@ The versions currently in this project are as follows:
     * A RandSeed command in the Header element can specify a random number seed to help in developing stochastic modeling based on damage mechanics materials or if you use expressions that use random numbers
     * TrackError custom task was improved (and bug fixes)
 
-  * Current master branch, Version 17.0 fixes (from 28 November 2023)
+  * Version 17.0 fixes (from 28 November 2023)
     * New material types
       * IsoDamageMech - isotropic or scalar damage mechanics modeling
       * IsoPhaseFieldSoftening - phase field fracture modeling

@@ -10,6 +10,12 @@ The version number is codeed using a static variable passed the super() construc
 
 The versions currently in this project are as follows:
 
+  * Version 12.1 (27 March 2026)
+    * Minor changes to work with updated code - commands and help
+
+ * Version 12.0 (17 April 2024)
+    * New version to work with updated code - commands and help
+
   * Version 11.0 (28 November 2023)
     * New version to work with update code - commands and help
     * Unified window with particle and mesh plots in window panel
